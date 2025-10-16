@@ -1,6 +1,5 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
-MultipleParametersExample(10,3);
 
 
 
@@ -20,6 +19,8 @@ MultipleParametersExample(multipleParametersNumber,factorToSkip);
 
 void CountToNumber(int numberToCountTo)
 {
+    if (numberToCountTo < 1)
+        return;
     for (int currentNumber = 0; currentNumber <= numberToCountTo; currentNumber++)
     {
         Console.WriteLine(currentNumber);
@@ -29,7 +30,7 @@ void CountToNumber(int numberToCountTo)
 void MultipleParametersExample(int numberToCountTo, int factorToSkip)
 {
     for (int currentNumber = 0; currentNumber <= numberToCountTo; currentNumber++)
-    {
+    {//The percentage sign is used for obtaining the remainder or modulus of a division operation
         if(currentNumber%factorToSkip != 0)
             Console.WriteLine(currentNumber);
     }
@@ -41,3 +42,9 @@ int ObtainNumberFromUser(string promptText)
     int numberToCount = Convert.ToInt32(Console.ReadLine());
     return numberToCount;
 }
+
+
+
+
+
+// To Do: Write a function that has more than one parameter - this can be anything you like.  

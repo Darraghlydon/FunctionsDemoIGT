@@ -2,7 +2,7 @@
 
 
 
-//CountToTen();
+CountToTen();
 
 
 
@@ -10,10 +10,10 @@
 
 
 
-
-Console.Write("Please Enter a Number to Count To:");
-int numberToCount = Convert.ToInt32(Console.ReadLine());
-CountToNumber(numberToCount);
+//
+// Console.Write("Please Enter a Number to Count To:");
+// int numberToCount = Convert.ToInt32(Console.ReadLine());
+// CountToNumber(numberToCount);
 
 
 
@@ -49,6 +49,3 @@ void CountToNumber(int numberToCountTo)
 
 
 
-
-
-// To Do: Write a function that has more than one parameter - this can be anything you like. An example could be counting to a number but skipping all factors of another integer you provide. 
