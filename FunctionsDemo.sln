@@ -4,6 +4,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FunctionsDemo", "FunctionsD
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FunctionsDemo2", "FunctionsDemo2\FunctionsDemo2.csproj", "{8C0B0C90-56D2-4A69-BB8C-58240AD09C78}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FunctionsDemo3", "FunctionsDemo3\FunctionsDemo3.csproj", "{CACC939D-FDFD-494E-AE53-FD93F35634A6}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -18,5 +20,9 @@ Global
 		{8C0B0C90-56D2-4A69-BB8C-58240AD09C78}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8C0B0C90-56D2-4A69-BB8C-58240AD09C78}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8C0B0C90-56D2-4A69-BB8C-58240AD09C78}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CACC939D-FDFD-494E-AE53-FD93F35634A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CACC939D-FDFD-494E-AE53-FD93F35634A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CACC939D-FDFD-494E-AE53-FD93F35634A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CACC939D-FDFD-494E-AE53-FD93F35634A6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

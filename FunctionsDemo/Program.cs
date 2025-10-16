@@ -1,5 +1,11 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
+/*
+ This file shows some basic usage of functions. Suggested way to use it is to run the program as it is, then uncomment
+ lines 17-20 to see how the function with a parameter runs.
+*/
+
+
 
 
 CountToTen();
